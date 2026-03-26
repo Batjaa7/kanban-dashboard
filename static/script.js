@@ -38,6 +38,12 @@ function createCard(text) {
   const actions = document.createElement("div");
   actions.className = "card-actions";
 
+  const btnTodo = document.createElement("button");
+  btnTodo.textContent = "To Do";
+  btnTodo.onclick = function () {
+    document.getElementById("todoColumn").appendChild(card);
+  };
+
   const btnDoing = document.createElement("button");
   btnDoing.textContent = "Doing";
   btnDoing.onclick = function () {
@@ -56,6 +62,7 @@ function createCard(text) {
     card.remove();
   };
 
+  actions.appendChild(btnTodo);
   actions.appendChild(btnDoing);
   actions.appendChild(btnDone);
   actions.appendChild(btnDelete);

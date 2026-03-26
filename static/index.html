@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kanban ToDo Dashboard</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
@@ -12,15 +12,19 @@
 
     <div class="todo-section">
       <h2>To-Do List</h2>
-      <input type="text" id="todoInput" placeholder="Write a task..." />
-      <button onclick="addTodo()">Add</button>
+      <div class="input-row">
+        <input type="text" id="todoInput" placeholder="Write a task..." />
+        <button onclick="addTodo()">Add</button>
+      </div>
       <ul id="todoList"></ul>
     </div>
 
     <div class="kanban-section">
       <h2>Kanban Board</h2>
-      <input type="text" id="cardInput" placeholder="Write a card..." />
-      <button onclick="addCard()">Add Card</button>
+      <div class="input-row">
+        <input type="text" id="cardInput" placeholder="Write a card..." />
+        <button onclick="addCard()">Add Card</button>
+      </div>
 
       <div class="board">
         <div class="column">
@@ -41,6 +45,6 @@
     </div>
   </div>
 
-  <script src="{{ url_for('static', filename='script.js') }}"></script>
+  <script src="script.js"></script>
 </body>
 </html>
