@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban ToDo Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Kanban + ToDo Dashboard</h1>
+
+    <div class="todo-section">
+      <h2>To-Do List</h2>
+      <input type="text" id="todoInput" placeholder="Write a task..." />
+      <button onclick="addTodo()">Add</button>
+      <ul id="todoList"></ul>
+    </div>
+
+    <div class="kanban-section">
+      <h2>Kanban Board</h2>
+      <input type="text" id="cardInput" placeholder="Write a card..." />
+      <button onclick="addCard()">Add Card</button>
+
+      <div class="board">
+        <div class="column">
+          <h3>To Do</h3>
+          <div id="todoColumn"></div>
+        </div>
+
+        <div class="column">
+          <h3>Doing</h3>
+          <div id="doingColumn"></div>
+        </div>
+
+        <div class="column">
+          <h3>Done</h3>
+          <div id="doneColumn"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
